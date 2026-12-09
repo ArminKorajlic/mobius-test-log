@@ -1,0 +1,19 @@
+{
+  "id": "test-log",
+  "name": "Test Log",
+  "version": "0.1.0",
+  "description": "Log test steps with pass, fail or a note, see which launcher this Möbius uses, and copy the run as text.",
+  "entry": "index.jsx",
+  "icon": "icon.png",
+  "offline_capable": false,
+  "permissions": {},
+  "source_files": [],
+  "license": "MIT",
+  "store": {
+    "tagline": "A simple log for test runs: pass, fail or note.",
+    "description": "Test Log helps when you check a Möbius after a change, such as a server or database move. Write down each step you test and mark it pass, fail or note. Entries are saved right away in the app. A badge shows which launcher this Möbius is linked to, production or staging, read from its own health page. Copy the whole run as plain text to share it with your team.",
+    "screenshots": [
+      {"src": "static/store/screen-1.png", "alt": "Test Log with one passed step, the launcher badge showing Staging, and the form to add the next step."}
+    ]
+  }
+}
